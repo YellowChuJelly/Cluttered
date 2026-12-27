@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "net.redchujelly.cluttered.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+  ],
+  "mixinextras": {
+    "minVersion": "0.5.0"
+  },
+  "mixins": [
+    "FireBlockInvoker",
+    "LivingEntityMixin",
+    "BedBlockMixin",
+    "FabricServerPlayerMixin",
+    "WoodTypeInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
