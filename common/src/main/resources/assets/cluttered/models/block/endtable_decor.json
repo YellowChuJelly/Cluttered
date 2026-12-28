@@ -1,7 +1,6 @@
 {
 	"credit": "Made with Blockbench",
 	"render_type": "minecraft:cutout",
-	"ambientocclusion": false,
 	"textures": {
 		"1": "cluttered:block/endtable_decor",
 		"particle": "cluttered:block/endtable_decor"

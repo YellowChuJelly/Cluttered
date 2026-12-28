@@ -24,7 +24,17 @@ public class DataGenerators {
         ExistingFileHelper existingFileHelper = event.getExistingFileHelper();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getLookupProvider();
 
+
+        ClutteredBlockTags blockTags = new ClutteredBlockTags(packOutput, lookupProvider, event.getExistingFileHelper());
+        generator.addProvider(event.includeServer(), blockTags);
+        generator.addProvider(event.includeServer(), new ClutteredItemTags(packOutput, lookupProvider, blockTags, event.getExistingFileHelper()));
+
+
         generator.addProvider(event.includeClient(), new ClutteredBlockstates(packOutput, existingFileHelper));
+        generator.addProvider(event.includeClient(), new ClutteredItemModels(packOutput, existingFileHelper));
+
+        generator.addProvider(event.includeServer(), new ClutteredRecipes(packOutput, lookupProvider));
+
 
     }
 
