@@ -1,0 +1,92 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "boat_paddle_wall",
+		"particle": "boat_paddle_wall"
+	},
+	"elements": [
+		{
+			"from": [2, 7, 15],
+			"to": [3, 9, 16],
+			"rotation": {"x": 0, "y": 0, "z": 0, "origin": [1, 7, 14]},
+			"faces": {
+				"north": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"east": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"south": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"west": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"up": {"uv": [6, 3, 6.5, 3.5], "texture": "#0"},
+				"down": {"uv": [6, 2.5, 6.5, 3], "texture": "#0"}
+			}
+		},
+		{
+			"from": [13, 7, 15],
+			"to": [14, 9, 16],
+			"rotation": {"x": 0, "y": 0, "z": 0, "origin": [12, 7, 14]},
+			"faces": {
+				"north": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"east": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"south": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"west": {"uv": [6, 2.5, 6.5, 3.5], "texture": "#0"},
+				"up": {"uv": [6, 3, 6.5, 3.5], "texture": "#0"},
+				"down": {"uv": [6, 2.5, 6.5, 3], "texture": "#0"}
+			}
+		},
+		{
+			"from": [0, 5.5, 15.5],
+			"to": [28, 10.5, 15.5],
+			"rotation": {"x": 0, "y": 0, "z": 0, "origin": [16, 6.5, 13.6]},
+			"faces": {
+				"north": {"uv": [14, 5, 0, 7.5], "texture": "#0"},
+				"south": {"uv": [0, 5, 14, 7.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-12, 5.5, 15.5],
+			"to": [0, 10.5, 15.5],
+			"rotation": {"x": 0, "y": 0, "z": 0, "origin": [16, 6.5, 13.6]},
+			"faces": {
+				"north": {"uv": [6, 7.5, 0, 10], "texture": "#0"},
+				"south": {"uv": [0, 7.5, 6, 10], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"translation": [0, -1, -2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"thirdperson_lefthand": {
+			"translation": [0, -1, -2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_righthand": {
+			"translation": [1, 0.25, -2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_lefthand": {
+			"translation": [1, 0.25, -2],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"ground": {
+			"translation": [0, 2, -3],
+			"scale": [0.3, 0.3, 0.3]
+		},
+		"gui": {
+			"scale": [0.35, 0.35, 0.35]
+		},
+		"fixed": {
+			"translation": [0, 0, -16],
+			"scale": [2, 2, 2]
+		}
+	},
+	"groups": [
+		{
+			"name": "2",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

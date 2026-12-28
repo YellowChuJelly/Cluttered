@@ -1,0 +1,67 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "cat_tree_wood_tall",
+		"particle": "cat_tree_wood_tall"
+	},
+	"elements": [
+		{
+			"from": [0, 5, 4],
+			"to": [16, 6, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-16, 5, 14]},
+			"faces": {
+				"north": {"uv": [0, 0, 8, 0.5], "texture": "#0"},
+				"east": {"uv": [9, 2, 15, 2.5], "texture": "#0"},
+				"south": {"uv": [0, 0, 8, 0.5], "texture": "#0"},
+				"west": {"uv": [3.5, 0, 9.5, 0.5], "texture": "#0"},
+				"up": {"uv": [8, 6, 0, 0], "texture": "#0"},
+				"down": {"uv": [8, 0, 0, 6], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 0, 0],
+			"translation": [0, 1, 2],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 0, 0],
+			"translation": [0, 1, 2],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"firstperson_righthand": {
+			"rotation": [3, 163, -9],
+			"translation": [-1.5, 3.75, 2.5],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"firstperson_lefthand": {
+			"rotation": [3, 163, -9],
+			"translation": [-1.5, 3.75, 2.5],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"ground": {
+			"translation": [0, 6, 0],
+			"scale": [0.2, 0.2, 0.2]
+		},
+		"gui": {
+			"rotation": [30, -135, 0],
+			"scale": [0.27, 0.27, 0.27]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [0, 0, -48],
+			"scale": [2, 2, 2]
+		}
+	},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [-42, 18, 9],
+			"color": 0,
+			"children": [0]
+		}
+	]
+}
