@@ -2383,57 +2383,58 @@ public class BlockRegistration {
     //ALPHABET BLOCKS
     //TODO Make horizontal
     public static final RegistrySupplier<Block> LETTER_BLOCK_A = registerBlock("alphabet_block_a",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_B = registerBlock("alphabet_block_b",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_C = registerBlock("alphabet_block_c",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_D = registerBlock("alphabet_block_d",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_E = registerBlock("alphabet_block_e",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_F = registerBlock("alphabet_block_f",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_G = registerBlock("alphabet_block_g",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_H = registerBlock("alphabet_block_h",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_I = registerBlock("alphabet_block_i",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_J = registerBlock("alphabet_block_j",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_K = registerBlock("alphabet_block_k",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_L = registerBlock("alphabet_block_l",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_M = registerBlock("alphabet_block_m",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_N = registerBlock("alphabet_block_n",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_O = registerBlock("alphabet_block_o",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_P = registerBlock("alphabet_block_p",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_Q = registerBlock("alphabet_block_q",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_R = registerBlock("alphabet_block_r",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_S = registerBlock("alphabet_block_s",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_T = registerBlock("alphabet_block_t",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_U = registerBlock("alphabet_block_u",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_V = registerBlock("alphabet_block_v",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_W = registerBlock("alphabet_block_w",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_X = registerBlock("alphabet_block_x",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_Y = registerBlock("alphabet_block_y",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
     public static final RegistrySupplier<Block> LETTER_BLOCK_Z = registerBlock("alphabet_block_z",
-            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+    
 
 
     public static void init() {

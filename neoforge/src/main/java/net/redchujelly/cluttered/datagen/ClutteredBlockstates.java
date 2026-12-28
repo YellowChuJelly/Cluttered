@@ -2139,34 +2139,59 @@ public class ClutteredBlockstates extends BlockStateProvider {
         picketFencegateBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE);
 
         //ALPHABET BLOCKS
-        blockWithItem((BlockRegistration.LETTER_BLOCK_A));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_B));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_C));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_D));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_E));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_F));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_G));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_H));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_I));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_J));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_K));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_L));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_M));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_N));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_O));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_P));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_Q));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_R));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_S));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_T));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_U));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_V));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_W));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_X));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_Y));
-        blockWithItem((BlockRegistration.LETTER_BLOCK_Z));
 
-
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_A.get(), models().orientable("alphabet_block_a", modLoc("block/alphabet_block_a"), modLoc("block/alphabet_block_a"), modLoc("block/alphabet_block_a")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_A);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_B.get(), models().orientable("alphabet_block_b", modLoc("block/alphabet_block_b"), modLoc("block/alphabet_block_b"), modLoc("block/alphabet_block_b")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_B);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_C.get(), models().orientable("alphabet_block_c", modLoc("block/alphabet_block_c"), modLoc("block/alphabet_block_c"), modLoc("block/alphabet_block_c")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_C);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_D.get(), models().orientable("alphabet_block_d", modLoc("block/alphabet_block_d"), modLoc("block/alphabet_block_d"), modLoc("block/alphabet_block_d")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_D);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_E.get(), models().orientable("alphabet_block_e", modLoc("block/alphabet_block_e"), modLoc("block/alphabet_block_e"), modLoc("block/alphabet_block_e")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_E);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_F.get(), models().orientable("alphabet_block_f", modLoc("block/alphabet_block_f"), modLoc("block/alphabet_block_f"), modLoc("block/alphabet_block_f")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_F);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_G.get(), models().orientable("alphabet_block_g", modLoc("block/alphabet_block_g"), modLoc("block/alphabet_block_g"), modLoc("block/alphabet_block_g")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_G);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_H.get(), models().orientable("alphabet_block_h", modLoc("block/alphabet_block_h"), modLoc("block/alphabet_block_h"), modLoc("block/alphabet_block_h")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_H);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_I.get(), models().orientable("alphabet_block_i", modLoc("block/alphabet_block_i"), modLoc("block/alphabet_block_i"), modLoc("block/alphabet_block_i")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_I);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_J.get(), models().orientable("alphabet_block_j", modLoc("block/alphabet_block_j"), modLoc("block/alphabet_block_j"), modLoc("block/alphabet_block_j")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_J);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_K.get(), models().orientable("alphabet_block_k", modLoc("block/alphabet_block_k"), modLoc("block/alphabet_block_k"), modLoc("block/alphabet_block_k")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_K);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_L.get(), models().orientable("alphabet_block_l", modLoc("block/alphabet_block_l"), modLoc("block/alphabet_block_l"), modLoc("block/alphabet_block_l")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_L);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_M.get(), models().orientable("alphabet_block_m", modLoc("block/alphabet_block_m"), modLoc("block/alphabet_block_m"), modLoc("block/alphabet_block_m")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_M);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_N.get(), models().orientable("alphabet_block_n", modLoc("block/alphabet_block_n"), modLoc("block/alphabet_block_n"), modLoc("block/alphabet_block_n")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_N);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_O.get(), models().orientable("alphabet_block_o", modLoc("block/alphabet_block_o"), modLoc("block/alphabet_block_o"), modLoc("block/alphabet_block_o")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_O);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_P.get(), models().orientable("alphabet_block_p", modLoc("block/alphabet_block_p"), modLoc("block/alphabet_block_p"), modLoc("block/alphabet_block_p")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_P);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_Q.get(), models().orientable("alphabet_block_q", modLoc("block/alphabet_block_q"), modLoc("block/alphabet_block_q"), modLoc("block/alphabet_block_q")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_Q);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_R.get(), models().orientable("alphabet_block_r", modLoc("block/alphabet_block_r"), modLoc("block/alphabet_block_r"), modLoc("block/alphabet_block_r")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_R);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_S.get(), models().orientable("alphabet_block_s", modLoc("block/alphabet_block_s"), modLoc("block/alphabet_block_s"), modLoc("block/alphabet_block_s")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_S);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_T.get(), models().orientable("alphabet_block_t", modLoc("block/alphabet_block_t"), modLoc("block/alphabet_block_t"), modLoc("block/alphabet_block_t")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_T);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_U.get(), models().orientable("alphabet_block_u", modLoc("block/alphabet_block_u"), modLoc("block/alphabet_block_u"), modLoc("block/alphabet_block_u")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_U);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_V.get(), models().orientable("alphabet_block_v", modLoc("block/alphabet_block_v"), modLoc("block/alphabet_block_v"), modLoc("block/alphabet_block_v")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_V);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_W.get(), models().orientable("alphabet_block_w", modLoc("block/alphabet_block_w"), modLoc("block/alphabet_block_w"), modLoc("block/alphabet_block_w")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_W);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_X.get(), models().orientable("alphabet_block_x", modLoc("block/alphabet_block_x"), modLoc("block/alphabet_block_x"), modLoc("block/alphabet_block_x")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_X);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_Y.get(), models().orientable("alphabet_block_y", modLoc("block/alphabet_block_y"), modLoc("block/alphabet_block_y"), modLoc("block/alphabet_block_y")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_Y);
+        horizontalBlock(BlockRegistration.LETTER_BLOCK_Z.get(), models().orientable("alphabet_block_z", modLoc("block/alphabet_block_z"), modLoc("block/alphabet_block_z"), modLoc("block/alphabet_block_z")), 0);
+        blockItem(BlockRegistration.LETTER_BLOCK_Z);
     }
 
     private void retroFridge(RegistrySupplier<Block> block) {
