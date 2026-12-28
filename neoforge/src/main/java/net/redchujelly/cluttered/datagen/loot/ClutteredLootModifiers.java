@@ -1,4 +1,4 @@
-package net.redchujelly.cluttered.loot;
+package net.redchujelly.cluttered.datagen.loot;
 
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;

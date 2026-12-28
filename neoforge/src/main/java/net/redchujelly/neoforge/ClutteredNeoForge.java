@@ -5,7 +5,7 @@ import net.neoforged.fml.ModLoadingContext;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.redchujelly.cluttered.Cluttered;
 import net.redchujelly.cluttered.blocks.entity.neoforge.BlockEntityRegistrationImpl;
-import net.redchujelly.cluttered.loot.ClutteredLootModifiers;
+import net.redchujelly.cluttered.datagen.loot.ClutteredLootModifiers;
 import net.redchujelly.cluttered.util.neoforge.NeoforgeClutteredFlammableBlocks;
 
 @net.neoforged.fml.common.Mod(Cluttered.MOD_ID)

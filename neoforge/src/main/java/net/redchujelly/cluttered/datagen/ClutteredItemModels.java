@@ -648,6 +648,21 @@ public class ClutteredItemModels extends ItemModelProvider {
         this.withExistingParent(BuiltInRegistries.BLOCK.getKey(BlockRegistration.LUNAR_OBSERVATORY_JARS.get()).getPath(),
                 ResourceLocation.fromNamespaceAndPath(Cluttered.MOD_ID, "block/lunar_observatory_jars_1"));
 
+        //3.1 CONTENT
+        simplePaneBlockItem(BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE).renderType("cutout");
+
+        balustradeItem(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE);
+        picketFenceItem(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE);
+        picketFenceGateItem(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE);
+
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW_SCROLL);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR_SCROLL);
+        bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF);
+
     }
 
     //From the Kaupenjoe Forge 1.20.1 tutorial #13

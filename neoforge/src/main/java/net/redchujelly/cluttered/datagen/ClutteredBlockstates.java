@@ -2064,6 +2064,109 @@ public class ClutteredBlockstates extends BlockStateProvider {
                                         models().getExistingFile(modLoc("block/cardboard_box_cluttered")))
                         .rotationY((int) state.getValue(BlockStateProperties.HORIZONTAL_FACING).toYRot())
                         .build());
+        
+        
+        
+        //3.1 UPDATE CONTENT
+        //ROSE_CHALCEDONY
+        blockWithItem((BlockRegistration.ROSE_CHALCEDONY));
+        slabBlock((SlabBlock) BlockRegistration.ROSE_CHALCEDONY_SLAB.get(), blockTexture(BlockRegistration.ROSE_CHALCEDONY.get()), blockTexture(BlockRegistration.ROSE_CHALCEDONY.get()));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_SLAB);
+        stairsBlock((StairBlock) BlockRegistration.ROSE_CHALCEDONY_STAIRS.get(), blockTexture(BlockRegistration.ROSE_CHALCEDONY.get()));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_STAIRS);
+        blockWithItem((BlockRegistration.ROSE_POLISHED_CHALCEDONY));
+        blockWithItem((BlockRegistration.ROSE_CHALCEDONY_BRICKS));
+        slabBlock((SlabBlock) BlockRegistration.ROSE_CHALCEDONY_BRICK_SLAB.get(), blockTexture(BlockRegistration.ROSE_CHALCEDONY_BRICKS.get()), blockTexture(BlockRegistration.ROSE_CHALCEDONY_BRICKS.get()));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_BRICK_SLAB);
+        stairsBlock((StairBlock) BlockRegistration.ROSE_CHALCEDONY_BRICK_STAIRS.get(), blockTexture(BlockRegistration.ROSE_CHALCEDONY_BRICKS.get()));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_BRICK_STAIRS);
+        blockWithItem((BlockRegistration.ROSE_CHISELED_CHALCEDONY));
+        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_BORDER.get(), modLoc("block/rose_chalcedony_border"), modLoc("block/rose_chalcedony_border"), modLoc("block/rose_chalcedony_border"));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_BORDER);
+        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_ACANTHUS.get(), modLoc("block/rose_chalcedony_acanthus"), modLoc("block/rose_chalcedony_acanthus"), modLoc("block/rose_chalcedony_acanthus"));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_ACANTHUS);
+        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_HELIX.get(), modLoc("block/rose_chalcedony_helix"), modLoc("block/rose_chalcedony_helix"), modLoc("block/rose_chalcedony_helix"));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_HELIX);
+        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_MEANDER.get(), modLoc("block/rose_chalcedony_meander"), modLoc("block/rose_chalcedony_meander"), modLoc("block/rose_chalcedony_meander"));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_MEANDER);
+        blockWithItem((BlockRegistration.ROSE_CHALCEDONY_TILES));
+        blockWithItem((BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES));
+        blockWithItem((BlockRegistration.ROSE_STARRY_CHISELED_CHALCEDONY));
+        axisBlock((RotatedPillarBlock) BlockRegistration.ROSE_CHALCEDONY_PILLAR.get(),
+                ResourceLocation.parse(Cluttered.MOD_ID + ":block/rose_chalcedony_pillar"),
+                ResourceLocation.parse(Cluttered.MOD_ID + ":block/rose_chalcedony_pillar_top" ));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_PILLAR);
+
+        directionalBlock(BlockRegistration.ROSE_CHALCEDONY_PILLAR_BASE.get(), models().cubeColumn("block/rose_chalcedony_pillar_base", modLoc("block/rose_chalcedony_pillar_base"), modLoc("block/rose_chalcedony_pillar_top")));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_PILLAR_BASE);
+        directionalBlock(BlockRegistration.ROSE_CHALCEDONY_PILLAR_DORIC.get(), models().cubeColumn("block/rose_chalcedony_pillar_doric", modLoc("block/rose_chalcedony_pillar_doric"), modLoc("block/rose_chalcedony_pillar_top")));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_PILLAR_DORIC);
+        directionalBlock(BlockRegistration.ROSE_CHALCEDONY_PILLAR_IONIC.get(), models().cubeColumn("block/rose_chalcedony_pillar_ionic", modLoc("block/rose_chalcedony_pillar_ionic"), modLoc("block/rose_chalcedony_pillar_top")));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_PILLAR_IONIC);
+
+        this.getVariantBuilder(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR.get())
+                .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Y).modelForState().modelFile(models().cubeColumn("rose_chalcedony_pillar_starry", modLoc("block/rose_chalcedony_pillar_starry"), modLoc("block/rose_chalcedony_pillar_top"))).nextModel()
+                .modelFile(models().cubeColumn("rose_chalcedony_pillar_starry_2", modLoc("block/rose_chalcedony_pillar_starry_alt"), modLoc("block/rose_chalcedony_pillar_top"))).addModel()
+                .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.Z).modelForState().modelFile(models().cubeColumn("rose_chalcedony_pillar_starry_3", modLoc("block/rose_chalcedony_pillar_starry"), modLoc("block/rose_chalcedony_pillar_top"))).rotationX(90).nextModel()
+                .modelFile(models().cubeColumn("rose_chalcedony_pillar_starry_4", modLoc("block/rose_chalcedony_pillar_starry_alt"), modLoc("block/rose_chalcedony_pillar_top"))).rotationX(90).addModel()
+                .partialState().with(RotatedPillarBlock.AXIS, Direction.Axis.X).modelForState().modelFile(models().cubeColumn("rose_chalcedony_pillar_starry_5", modLoc("block/rose_chalcedony_pillar_starry"), modLoc("block/rose_chalcedony_pillar_top"))).rotationX(90).rotationY(90).nextModel()
+                .modelFile(models().cubeColumn("rose_chalcedony_pillar_starry_6", modLoc("block/rose_chalcedony_pillar_starry_alt"), modLoc("block/rose_chalcedony_pillar_top"))).rotationX(90).rotationY(90).addModel();
+        blockItem(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR);
+
+        directionalBlock(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_BASE.get(), models().cubeColumn("block/rose_chalcedony_pillar_starry_base", modLoc("block/rose_chalcedony_pillar_starry_base"), modLoc("block/rose_chalcedony_pillar_starry_top")));
+        blockItem(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_BASE);
+        directionalBlock(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_DORIC.get(), models().cubeColumn("block/rose_chalcedony_pillar_starry_doric", modLoc("block/rose_chalcedony_pillar_starry_doric"), modLoc("block/rose_chalcedony_pillar_starry_top")));
+        blockItem(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_DORIC);
+        directionalBlock(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_IONIC.get(), models().cubeColumn("block/rose_chalcedony_pillar_starry_ionic", modLoc("block/rose_chalcedony_pillar_starry_ionic"), modLoc("block/rose_chalcedony_pillar_starry_top")));
+        blockItem(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_IONIC);
+
+        simpleBlockWithItem(BlockRegistration.ROSE_CHALCEDONY_WINDOW.get(), models().cubeAll("rose_chalcedony_window", modLoc("block/rose_chalcedony_window")).renderType("cutout"));
+        paneBlockWithRenderType((IronBarsBlock) BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE.get(), modLoc("block/rose_chalcedony_window"), modLoc("block/rose_chalcedony_glass_pane_top"), "cutout");
+
+//        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get(), modLoc("block/rose_chalcedony_textile_block"), modLoc("block/rose_chalcedony_textile_block"), modLoc("block/rose_chalcedony_textile_block"));
+//        blockItem(BlockRegistration.ROSE_CHALCEDONY_TEXTILES);
+
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW_SCROLL);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR_SCROLL);
+        bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF);
+
+        balustradeBlock(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE);
+        picketFenceBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE);
+        picketFencegateBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE);
+
+        //ALPHABET BLOCKS
+        blockWithItem((BlockRegistration.LETTER_BLOCK_A));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_B));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_C));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_D));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_E));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_F));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_G));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_H));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_I));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_J));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_K));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_L));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_M));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_N));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_O));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_P));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_Q));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_R));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_S));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_T));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_U));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_V));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_W));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_X));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_Y));
+        blockWithItem((BlockRegistration.LETTER_BLOCK_Z));
+
+
     }
 
     private void retroFridge(RegistrySupplier<Block> block) {
@@ -2330,11 +2433,11 @@ public class ClutteredBlockstates extends BlockStateProvider {
                 .forAllStates(state ->
                         ConfiguredModel.builder().modelFile(
                                         //ternary operator with a nested ternary operator
-                                        state.getValue(PicketFenceGateBlock.OPEN_STATE).equals(PicketFenceGateOpen.CLOSED) ?
+                                        state.getValue(((PicketFenceGateBlock) block.get()).getOpenState()).equals(PicketFenceGateBlock.PicketFenceGateOpen.CLOSED) ?
                                                 //ternary operator result 1
                                                 models().getBuilder("block/" + id + "_closed").parent(models().getExistingFile(modLoc("block/picket_fence_gate_closed"))).texture("1", "block/" + id).texture("particle", "block/" + id) :
                                                 //ternary operator result 2 (nested ternary)
-                                                state.getValue(PicketFenceGateBlock.OPEN_STATE).equals(PicketFenceGateOpen.FORWARD) ?
+                                                state.getValue(((PicketFenceGateBlock) block.get()).getOpenState()).equals(PicketFenceGateBlock.PicketFenceGateOpen.FORWARD) ?
                                                         //nested ternary operator result 1
                                                         models().getBuilder("block/" + id + "_forward").parent(models().getExistingFile(modLoc("block/picket_fence_gate_open_forwards"))).texture("1", "block/" + id).texture("particle", "block/" + id) :
                                                         //nested ternary operator result 2

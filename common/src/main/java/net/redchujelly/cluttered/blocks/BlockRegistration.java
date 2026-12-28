@@ -29,7 +29,7 @@ import java.util.HashMap;
 import java.util.function.Supplier;
 
 public class BlockRegistration {
-    protected static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Cluttered.MOD_ID, Registries.BLOCK);
+    public static final DeferredRegister<Block> BLOCKS = DeferredRegister.create(Cluttered.MOD_ID, Registries.BLOCK);
     protected static final DeferredRegister<Item> BLOCK_ITEMS = DeferredRegister.create(Cluttered.MOD_ID, Registries.ITEM);
 
     public static final HashMap<RegistrySupplier<Block>, Integer> FUEL_BLOCKS = new HashMap<>();
@@ -2296,6 +2296,145 @@ public class BlockRegistration {
 
     public static final RegistrySupplier<Block> COTTAGE_ARMCHAIR = registerBlock("cottage_armchair",
             () -> new CottageArmchairBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_WOOL).noOcclusion()));
+
+
+    //3.1 UPDATE CONTENT
+
+    //ROSE CHALCEDONY SET
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY = registerBlock("rose_chalcedony_raw",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_STAIRS = registerBlock("rose_chalcedony_stairs",
+            () -> new StairBlock(BlockRegistration.ROSE_CHALCEDONY.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_STAIRS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_SLAB = registerBlock("rose_chalcedony_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_SLAB).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRICKS = registerBlock("rose_chalcedony_bricks",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRICK_STAIRS = registerBlock("rose_chalcedony_brick_stairs",
+            () -> new StairBlock(BlockRegistration.ROSE_CHALCEDONY.get().defaultBlockState(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_STAIRS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRICK_SLAB = registerBlock("rose_chalcedony_brick_slab",
+            () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_SLAB).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_TILES = registerBlock("rose_chalcedony_tiles",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_SMALL_TILES = registerBlock("rose_chalcedony_subway_tiles",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_POLISHED_CHALCEDONY = registerBlock("rose_chalcedony_polished",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHISELED_CHALCEDONY = registerBlock("rose_chalcedony_chiseled_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BORDER = registerBlock("rose_chalcedony_border",
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_ACANTHUS = registerBlock("rose_chalcedony_acanthus",
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_HELIX = registerBlock("rose_chalcedony_helix",
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_MEANDER = registerBlock("rose_chalcedony_meander",
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_STARRY_CHISELED_CHALCEDONY = registerBlock("rose_chalcedony_sun_block",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK).lightLevel(p -> 15)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PILLAR = registerBlock("rose_chalcedony_pillar",
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PILLAR_BASE = registerBlock("rose_chalcedony_pillar_base",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PILLAR_DORIC = registerBlock("rose_chalcedony_pillar_doric",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PILLAR_IONIC = registerBlock("rose_chalcedony_pillar_ionic",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_STARRY_CHALCEDONY_PILLAR = registerBlock("rose_chalcedony_pillar_starry",
+            () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK).lightLevel(p -> 5)));
+    public static final RegistrySupplier<Block> ROSE_STARRY_CHALCEDONY_PILLAR_BASE = registerBlock("rose_chalcedony_pillar_starry_base",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK).lightLevel(p -> 5)));
+    public static final RegistrySupplier<Block> ROSE_STARRY_CHALCEDONY_PILLAR_DORIC = registerBlock("rose_chalcedony_pillar_starry_doric",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK).lightLevel(p -> 5)));
+    public static final RegistrySupplier<Block> ROSE_STARRY_CHALCEDONY_PILLAR_IONIC = registerBlock("rose_chalcedony_pillar_starry_ionic",
+            () -> new DirectionalPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_PILLAR).mapColor(DyeColor.PINK).lightLevel(p -> 5)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_TEXTILES = registerBlock("rose_chalcedony_textile_block",
+            () -> new CustomHorizontalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BRICKS).mapColor(DyeColor.PINK)));
+
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_VICTORIAN = registerBlock("rose_chalcedony_victorian_bracket",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_BOW = registerBlock("rose_chalcedony_victorian_bracket_bow",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_BOW_SCROLL = registerBlock("rose_chalcedony_victorian_bracket_bow_scroll",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_SCROLL = registerBlock("rose_chalcedony_victorian_bracket_scroll",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_STAR = registerBlock("rose_chalcedony_victorian_bracket_star",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_STAR_SCROLL = registerBlock("rose_chalcedony_victorian_bracket_star_scroll",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF = registerBlock("rose_chalcedony_victorian_bracket_scroll_shelf",
+            () -> new BracketBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK).noOcclusion()));
+
+
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_WINDOW = registerBlock("rose_chalcedony_window",
+            () -> new CustomGlassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_WINDOW_PANE = registerBlock("rose_chalcedony_window_pane",
+            () -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).mapColor(DyeColor.PINK)));
+
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_BALUSTRADE = registerBlock("rose_chalcedony_balustrade",
+            () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_WALL).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PICKET_FENCE = registerBlock("rose_chalcedony_picket_fence",
+            () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_WALL).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_PICKET_FENCE_GATE = registerBlock("rose_chalcedony_picket_fence_gate",
+            () -> new PicketFenceGateBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_WALL).mapColor(DyeColor.PINK)));
+
+    //ALPHABET BLOCKS
+    //TODO Make horizontal
+    public static final RegistrySupplier<Block> LETTER_BLOCK_A = registerBlock("alphabet_block_a",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_B = registerBlock("alphabet_block_b",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_C = registerBlock("alphabet_block_c",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_D = registerBlock("alphabet_block_d",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_E = registerBlock("alphabet_block_e",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_F = registerBlock("alphabet_block_f",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_G = registerBlock("alphabet_block_g",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_H = registerBlock("alphabet_block_h",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_I = registerBlock("alphabet_block_i",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_J = registerBlock("alphabet_block_j",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_K = registerBlock("alphabet_block_k",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_L = registerBlock("alphabet_block_l",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_M = registerBlock("alphabet_block_m",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_N = registerBlock("alphabet_block_n",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_O = registerBlock("alphabet_block_o",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_P = registerBlock("alphabet_block_p",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.ORANGE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_Q = registerBlock("alphabet_block_q",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_R = registerBlock("alphabet_block_r",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_S = registerBlock("alphabet_block_s",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_T = registerBlock("alphabet_block_t",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_U = registerBlock("alphabet_block_u",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_V = registerBlock("alphabet_block_v",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.RED)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_W = registerBlock("alphabet_block_w",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.BLUE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_X = registerBlock("alphabet_block_x",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.YELLOW)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_Y = registerBlock("alphabet_block_y",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.PURPLE)));
+    public static final RegistrySupplier<Block> LETTER_BLOCK_Z = registerBlock("alphabet_block_z",
+            () -> new CustomWoodBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).mapColor(DyeColor.GREEN)));
+
 
     public static void init() {
         BLOCKS.register();

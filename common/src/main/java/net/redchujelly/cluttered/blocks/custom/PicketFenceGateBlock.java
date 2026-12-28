@@ -122,6 +122,10 @@ public class PicketFenceGateBlock extends CustomHorizontalBlock {
         pBuilder.add(OPEN_STATE).add(POWERED);
     }
 
+    public EnumProperty<PicketFenceGateOpen> getOpenState(){
+        return OPEN_STATE;
+    }
+
     public boolean isPathfindable(BlockState pState, BlockGetter pLevel, BlockPos pPos, PathComputationType pType) {
         switch (pType) {
             case LAND -> {

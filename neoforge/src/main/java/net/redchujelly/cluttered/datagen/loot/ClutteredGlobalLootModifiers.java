@@ -1,4 +1,4 @@
-package net.redchujelly.cluttered.loot;
+package net.redchujelly.cluttered.datagen.loot;
 
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;

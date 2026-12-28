@@ -342,6 +342,45 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_IONIC.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW_PANE.get());
+                        //ROSE_CHALCEDONY SET
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_STAIRS.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_SLAB.get());
+                        output.accept(BlockRegistration.ROSE_POLISHED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRICKS.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRICK_STAIRS.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRICK_SLAB.get());
+                        output.accept(BlockRegistration.ROSE_CHISELED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BORDER.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_ACANTHUS.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_HELIX.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_MEANDER.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_BASE.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_DORIC.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_IONIC.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE.get());
+
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_BOW_SCROLL.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR_SCROLL.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF.get());
+
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHISELED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_BASE.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_DORIC.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_IONIC.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE.get());
                         //MARBLE SET
                         output.accept(BlockRegistration.MARBLE.get());
                         output.accept(BlockRegistration.MARBLE_STAIRS.get());
@@ -654,6 +693,32 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.HONEY_JAR_BLOCK.get());
                         output.accept(BlockRegistration.BLUEBERRY_JAR_BLOCK .get());
 
+                        output.accept(BlockRegistration.LETTER_BLOCK_A.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_B.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_C.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_D.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_E.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_F.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_G.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_H.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_I.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_J.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_K.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_L.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_M.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_N.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_O.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_P.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_Q.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_R.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_S.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_T.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_U.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_V.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_W.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_X.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_Y.get());
+                        output.accept(BlockRegistration.LETTER_BLOCK_Z.get());
 
                         output.accept(BlockRegistration.BLACK_CAT_WINDOW.get());
                         output.accept(BlockRegistration.BLACK_CAT_WINDOW_PANE.get());

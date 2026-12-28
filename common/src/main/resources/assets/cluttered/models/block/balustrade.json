@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"render_type": "minecraft:cutout",
 	"textures": {
-		"1": "E:/blockbenchwork/cluttered/3.1/FINISHED NEW BLOCKS TEXTURES ETC/updated textures - preexisting/chalcedony_balustrade",
+		"2": "chalcedony_balustrade",
 		"particle": "chalcedony_balustrade"
 	},
 	"elements": [

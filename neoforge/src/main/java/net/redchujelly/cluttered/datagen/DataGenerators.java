@@ -33,9 +33,10 @@ public class DataGenerators {
         generator.addProvider(event.includeClient(), new ClutteredBlockstates(packOutput, existingFileHelper));
         generator.addProvider(event.includeClient(), new ClutteredItemModels(packOutput, existingFileHelper));
 
+        generator.addProvider(event.includeServer(), ClutteredLootTableProvider.create(packOutput, lookupProvider));
         generator.addProvider(event.includeServer(), new ClutteredRecipes(packOutput, lookupProvider));
 
-
+        generator.addProvider(event.includeServer(), new ClutteredWorldgen(packOutput, lookupProvider));
     }
 
 }
