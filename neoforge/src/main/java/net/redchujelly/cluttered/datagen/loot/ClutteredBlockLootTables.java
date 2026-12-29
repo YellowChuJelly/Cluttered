@@ -1373,7 +1373,10 @@ public class ClutteredBlockLootTables extends BlockLootSubProvider {
 
         add(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get(), block -> createDoorTable(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get()));
         add(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get(), block -> createDoorTable(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get()));
-        dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_TOP.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_BOTTOM.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
 

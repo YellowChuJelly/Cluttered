@@ -390,6 +390,9 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_TILES.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_TOP.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());

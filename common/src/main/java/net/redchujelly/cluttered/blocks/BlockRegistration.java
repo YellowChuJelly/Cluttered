@@ -2491,6 +2491,12 @@ public class BlockRegistration {
             () -> new DoorBlock(BlockSetType.STONE, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_DOOR).mapColor(DyeColor.PINK)));
     public static final RegistrySupplier<Block> ROSE_CHALCEDONY_STARRY_DOOR = registerBlock("rose_chalcedony_starry_door",
             () -> new DoorBlock(BlockSetType.STONE, BlockBehaviour.Properties.ofFullCopy(Blocks.IRON_DOOR).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_DIAMOND_TILES = registerBlock("rose_chalcedony_small_diamond_tiles",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_DIAMOND_TILES_TOP = registerBlock("rose_chalcedony_small_diamond_tiles_top",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK)));
+    public static final RegistrySupplier<Block> ROSE_CHALCEDONY_DIAMOND_TILES_BOTTOM = registerBlock("rose_chalcedony_small_diamond_tiles_bottom",
+            () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK)));
     public static final RegistrySupplier<Block> ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES = registerBlock("rose_chalcedony_multicolor_small_diamond_tiles",
             () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.QUARTZ_BLOCK).mapColor(DyeColor.PINK)));
     public static final RegistrySupplier<Block> ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP = registerBlock("rose_chalcedony_multicolor_small_diamond_tiles_top",
