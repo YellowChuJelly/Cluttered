@@ -662,6 +662,14 @@ public class ClutteredItemModels extends ItemModelProvider {
         bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN);
         bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR_SCROLL);
         bracketItem(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF);
+        simpleBlockItem(BlockRegistration.CHALCEDONY_STARRY_DOOR);
+        simpleBlockItem(BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR);
+        simpleBlockItem(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR);
+        simpleBlockItem(BlockRegistration.MARBLE_STARRY_DOOR);
+        simpleBlockItem(BlockRegistration.CHALCEDONY_FRENCH_DOOR);
+        simpleBlockItem(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR);
+        simpleBlockItem(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR);
+
 
     }
 
@@ -674,7 +682,7 @@ public class ClutteredItemModels extends ItemModelProvider {
         String id = block.getId().toString().replace("cluttered:", "");
 
         this.withExistingParent(BuiltInRegistries.BLOCK.getKey(block.get()).getPath(), modLoc("block/balustrade"))
-                .texture("2", modLoc("block/" + id));
+                .texture("1", modLoc("block/" + id));
     }
     public void bracketItem(RegistrySupplier<Block> block) {
         String id = block.getId().toString().replace("cluttered:", "");

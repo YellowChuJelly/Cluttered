@@ -489,7 +489,7 @@ public class ClutteredBlockstates extends BlockStateProvider {
         simpleBlockWithItem(BlockRegistration.CHALCEDONY_WINDOW.get(), models().cubeAll("chalcedony_window", modLoc("block/chalcedony_window")).renderType("cutout"));
         paneBlockWithRenderType((IronBarsBlock) BlockRegistration.CHALCEDONY_WINDOW_PANE.get(), modLoc("block/chalcedony_window"), modLoc("block/chalcedony_glass_pane_top"), "cutout");
 
-        horizontalBlock(BlockRegistration.CHALCEDONY_TEXTILES.get(), modLoc("block/textile_block_chalcedony"), modLoc("block/textile_block_chalcedony"), modLoc("block/textile_block_chalcedony"));
+        horizontalBlock(BlockRegistration.CHALCEDONY_TEXTILES.get(), models().getBuilder("block/textile_block_chalcedony").parent(models().getExistingFile(mcLoc("template_glazed_terracotta"))).texture("pattern", "block/textile_block_chalcedony"));
         blockItem(BlockRegistration.CHALCEDONY_TEXTILES);
 
         //DEEP CHALCEDONY
@@ -548,7 +548,7 @@ public class ClutteredBlockstates extends BlockStateProvider {
         simpleBlockWithItem(BlockRegistration.DEEP_CHALCEDONY_WINDOW.get(), models().cubeAll("deep_chalcedony_window", modLoc("block/deep_chalcedony_window")).renderType("cutout"));
         paneBlockWithRenderType((IronBarsBlock) BlockRegistration.DEEP_CHALCEDONY_WINDOW_PANE.get(), modLoc("block/deep_chalcedony_window"), modLoc("block/deep_chalcedony_glass_pane_top"), "cutout");
 
-        horizontalBlock(BlockRegistration.DEEP_CHALCEDONY_TEXTILES.get(), modLoc("block/textile_block_deep_chalcedony"), modLoc("block/textile_block_deep_chalcedony"), modLoc("block/textile_block_deep_chalcedony"));
+        horizontalBlock(BlockRegistration.DEEP_CHALCEDONY_TEXTILES.get(), models().getBuilder("block/textile_block_deep_chalcedony").parent(models().getExistingFile(mcLoc("template_glazed_terracotta"))).texture("pattern", "block/textile_block_deep_chalcedony"));
         blockItem(BlockRegistration.DEEP_CHALCEDONY_TEXTILES);
 
         //MARBLE
@@ -587,7 +587,8 @@ public class ClutteredBlockstates extends BlockStateProvider {
         directionalBlock(BlockRegistration.MARBLE_PILLAR_IONIC.get(), models().cubeColumn("block/marble_pillar_ionic", modLoc("block/marble_pillar_ionic"), modLoc("block/marble_pillar_top")));
         blockItem(BlockRegistration.MARBLE_PILLAR_IONIC);
 
-        horizontalBlock(BlockRegistration.MARBLE_TEXTILES.get(), modLoc("block/textile_block_marble"), modLoc("block/textile_block_marble"), modLoc("block/textile_block_marble"));
+
+        horizontalBlock(BlockRegistration.MARBLE_TEXTILES.get(), models().getBuilder("block/textile_block_marble").parent(models().getExistingFile(mcLoc("template_glazed_terracotta"))).texture("pattern", "block/textile_block_marble"));
         blockItem(BlockRegistration.MARBLE_TEXTILES);
 
         balustradeBlock(BlockRegistration.MARBLE_BALUSTRADE);
@@ -833,7 +834,7 @@ public class ClutteredBlockstates extends BlockStateProvider {
         simpleBlockWithItem(BlockRegistration.RED_MUSHROOM_WAINSCOTING.get(), models().cubeColumn("red_mushroom_wainscoting", modLoc("block/red_mushroom_wainscoting"), modLoc("block/red_mushroom_wainscoting")));
         simpleBlockWithItem(BlockRegistration.ALABASTER_WAINSCOTING.get(), models().cubeColumn("alabaster_wainscoting", modLoc("block/alabaster_wainscoting"), modLoc("block/alabaster_wainscoting")));
 
-        horizontalBlock(BlockRegistration.STONE_TEXTILES.get(), modLoc("block/textile_block_stone"), modLoc("block/textile_block_stone"), modLoc("block/textile_block_stone"));
+        horizontalBlock(BlockRegistration.STONE_TEXTILES.get(), models().getBuilder("block/textile_block_stone").parent(models().getExistingFile(mcLoc("template_glazed_terracotta"))).texture("pattern", "block/textile_block_stone"));
         blockItem(BlockRegistration.STONE_TEXTILES);
 
         blockWithItem(BlockRegistration.GINGERBREAD_BRICKS);
@@ -2123,8 +2124,8 @@ public class ClutteredBlockstates extends BlockStateProvider {
         simpleBlockWithItem(BlockRegistration.ROSE_CHALCEDONY_WINDOW.get(), models().cubeAll("rose_chalcedony_window", modLoc("block/rose_chalcedony_window")).renderType("cutout"));
         paneBlockWithRenderType((IronBarsBlock) BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE.get(), modLoc("block/rose_chalcedony_window"), modLoc("block/rose_chalcedony_glass_pane_top"), "cutout");
 
-//        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get(), modLoc("block/rose_chalcedony_textile_block"), modLoc("block/rose_chalcedony_textile_block"), modLoc("block/rose_chalcedony_textile_block"));
-//        blockItem(BlockRegistration.ROSE_CHALCEDONY_TEXTILES);
+        horizontalBlock(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get(), models().getBuilder("block/rose_chalcedony_textile_block").parent(models().getExistingFile(mcLoc("template_glazed_terracotta"))).texture("pattern", "block/rose_chalcedony_textile_block"));
+        blockItem(BlockRegistration.ROSE_CHALCEDONY_TEXTILES);
 
         bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN);
         bracketBlock(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL);
@@ -2137,6 +2138,7 @@ public class ClutteredBlockstates extends BlockStateProvider {
         balustradeBlock(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE);
         picketFenceBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE);
         picketFencegateBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE);
+
 
         //ALPHABET BLOCKS
 
@@ -2192,6 +2194,45 @@ public class ClutteredBlockstates extends BlockStateProvider {
         blockItem(BlockRegistration.LETTER_BLOCK_Y);
         horizontalBlock(BlockRegistration.LETTER_BLOCK_Z.get(), models().orientable("alphabet_block_z", modLoc("block/alphabet_block_z"), modLoc("block/alphabet_block_z"), modLoc("block/alphabet_block_z")), 0);
         blockItem(BlockRegistration.LETTER_BLOCK_Z);
+
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_WILLOW));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_CRABAPPLE));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_POPLAR));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_SYCAMORE));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_MAPLE));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_BLUE_MUSHROOM));
+        blockWithItem((BlockRegistration.SMOOTH_PLANKS_RED_MUSHROOM));
+
+        doorBlock((DoorBlock) BlockRegistration.CHALCEDONY_STARRY_DOOR.get(), modLoc("block/chalcedony_starry_door_bottom"), modLoc("block/chalcedony_starry_door_top"));
+        doorBlock((DoorBlock) BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR.get(), modLoc("block/deep_chalcedony_starry_door_bottom"), modLoc("block/deep_chalcedony_starry_door_top"));
+        doorBlock((DoorBlock) BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get(), modLoc("block/rose_chalcedony_starry_door_bottom"), modLoc("block/rose_chalcedony_starry_door_top"));
+        doorBlock((DoorBlock) BlockRegistration.MARBLE_STARRY_DOOR.get(), modLoc("block/marble_starry_door_bottom"), modLoc("block/marble_starry_door_top"));
+
+        doorBlockWithRenderType((DoorBlock) BlockRegistration.CHALCEDONY_FRENCH_DOOR.get(), modLoc("block/chalcedony_french_door_bottom"), modLoc("block/chalcedony_french_door_top"), "minecraft:cutout");
+        doorBlockWithRenderType((DoorBlock) BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get(), modLoc("block/deep_chalcedony_french_door_bottom"), modLoc("block/deep_chalcedony_french_door_top"), "minecraft:cutout");
+        doorBlockWithRenderType((DoorBlock) BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get(), modLoc("block/rose_chalcedony_french_door_bottom"), modLoc("block/rose_chalcedony_french_door_top"), "minecraft:cutout");
+
+        blockWithItem((BlockRegistration.CHALCEDONY_DIAMOND_TILES));
+        simpleBlockWithItem(BlockRegistration.CHALCEDONY_DIAMOND_TILES_TOP.get(), models().cubeColumn("chalcedony_small_diamond_tiles_top", modLoc("block/chalcedony_small_diamond_tiles_top"), modLoc("block/chalcedony_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.CHALCEDONY_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("chalcedony_small_diamond_tiles_bottom", modLoc("block/chalcedony_small_diamond_tiles_bottom"), modLoc("block/chalcedony_small_diamond_tiles")));
+        blockWithItem((BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES));
+        simpleBlockWithItem(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get(), models().cubeColumn("chalcedony_multicolor_small_diamond_tiles_top", modLoc("block/chalcedony_multicolor_small_diamond_tiles_top"), modLoc("block/chalcedony_multicolor_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("chalcedony_multicolor_small_diamond_tiles_bottom", modLoc("block/chalcedony_multicolor_small_diamond_tiles_bottom"), modLoc("block/chalcedony_multicolor_small_diamond_tiles")));
+        
+        blockWithItem((BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES));
+        simpleBlockWithItem(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES_TOP.get(), models().cubeColumn("deep_chalcedony_small_diamond_tiles_top", modLoc("block/deep_chalcedony_small_diamond_tiles_top"), modLoc("block/deep_chalcedony_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("deep_chalcedony_small_diamond_tiles_bottom", modLoc("block/deep_chalcedony_small_diamond_tiles_bottom"), modLoc("block/deep_chalcedony_small_diamond_tiles")));
+        blockWithItem((BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES));
+        simpleBlockWithItem(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get(), models().cubeColumn("deep_chalcedony_multicolor_small_diamond_tiles_top", modLoc("block/deep_chalcedony_multicolor_small_diamond_tiles_top"), modLoc("block/deep_chalcedony_multicolor_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("deep_chalcedony_multicolor_small_diamond_tiles_bottom", modLoc("block/deep_chalcedony_multicolor_small_diamond_tiles_bottom"), modLoc("block/deep_chalcedony_multicolor_small_diamond_tiles")));
+
+        blockWithItem((BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES));
+        simpleBlockWithItem(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get(), models().cubeColumn("rose_chalcedony_multicolor_small_diamond_tiles_top", modLoc("block/rose_chalcedony_multicolor_small_diamond_tiles_top"), modLoc("block/rose_chalcedony_multicolor_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("rose_chalcedony_multicolor_small_diamond_tiles_bottom", modLoc("block/rose_chalcedony_multicolor_small_diamond_tiles_bottom"), modLoc("block/rose_chalcedony_multicolor_small_diamond_tiles")));
+
+        simpleBlockWithItem(BlockRegistration.MARBLE_DIAMOND_TILES_TOP.get(), models().cubeColumn("marble_small_diamond_tiles_top", modLoc("block/marble_small_diamond_tiles_top"), modLoc("block/marble_small_diamond_tiles")));
+        simpleBlockWithItem(BlockRegistration.MARBLE_DIAMOND_TILES_BOTTOM.get(), models().cubeColumn("marble_small_diamond_tiles_bottom", modLoc("block/marble_small_diamond_tiles_bottom"), modLoc("block/marble_small_diamond_tiles")));
+        blockWithItem((BlockRegistration.MARBLE_DIAMOND_TILES));
     }
 
     private void retroFridge(RegistrySupplier<Block> block) {

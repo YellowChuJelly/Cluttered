@@ -52,6 +52,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.WILLOW_WINDOW.get());
                         output.accept(BlockRegistration.WILLOW_WINDOW_PANE.get());
                         output.accept(BlockRegistration.WILLOW_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_WILLOW.get());
                         output.accept(BlockRegistration.PURPLE_PLANTER.get());
 
 
@@ -99,6 +100,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.POPLAR_WINDOW.get());
                         output.accept(BlockRegistration.POPLAR_WINDOW_PANE.get());
                         output.accept(BlockRegistration.POPLAR_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_POPLAR.get());
                         output.accept(BlockRegistration.YELLOW_PLANTER.get());
 
                         //FLOWERING POPLAR WOODSET
@@ -146,6 +148,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CRABAPPLE_WINDOW.get());
                         output.accept(BlockRegistration.CRABAPPLE_WINDOW_PANE.get());
                         output.accept(BlockRegistration.CRABAPPLE_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_CRABAPPLE.get());
                         output.accept(BlockRegistration.PINK_PLANTER.get());
 
                         //FLOWERING CRABAPPLE WOODSET
@@ -193,6 +196,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.SYCAMORE_WINDOW.get());
                         output.accept(BlockRegistration.SYCAMORE_WINDOW_PANE.get());
                         output.accept(BlockRegistration.SYCAMORE_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_SYCAMORE.get());
                         output.accept(BlockRegistration.GREEN_PLANTER.get());
 
                         //FLUORESCENT MAPLE WOODSET
@@ -218,6 +222,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MAPLE_WINDOW.get());
                         output.accept(BlockRegistration.MAPLE_WINDOW_PANE.get());
                         output.accept(BlockRegistration.MAPLE_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_MAPLE.get());
                         output.accept(BlockRegistration.FLUORESCENT_PLANTER.get());
 
                         //BLUE MUSHROOM WOODSET
@@ -240,6 +245,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.BLUE_MUSHROOM_WINDOW.get());
                         output.accept(BlockRegistration.BLUE_MUSHROOM_WINDOW_PANE.get());
                         output.accept(BlockRegistration.BLUE_MUSHROOM_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_BLUE_MUSHROOM.get());
                         output.accept(BlockRegistration.BLUE_PLANTER.get());
 
                         //RED MUSHROOM WOODSET
@@ -262,6 +268,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.RED_MUSHROOM_WINDOW.get());
                         output.accept(BlockRegistration.RED_MUSHROOM_WINDOW_PANE.get());
                         output.accept(BlockRegistration.RED_MUSHROOM_WAINSCOTING.get());
+                        output.accept(BlockRegistration.SMOOTH_PLANKS_RED_MUSHROOM.get());
                         output.accept(BlockRegistration.RED_PLANTER.get());
 
                         //CHALCEDONY SET
@@ -278,6 +285,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_STARRY_DOOR.get());
+                        output.accept(BlockRegistration.CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.CHALCEDONY_PILLAR_BASE.get());
                         output.accept(BlockRegistration.CHALCEDONY_PILLAR.get());
                         output.accept(BlockRegistration.CHALCEDONY_PILLAR_DORIC.get());
@@ -285,6 +294,21 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.CHALCEDONY_TILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_SMALL_TILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.CHALCEDONY_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.STARRY_CHISELED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_BASE.get());
+                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR.get());
+                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_DORIC.get());
+                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_IONIC.get());
+                        output.accept(BlockRegistration.CHALCEDONY_WINDOW.get());
+                        output.accept(BlockRegistration.CHALCEDONY_WINDOW_PANE.get());
 
                         output.accept(BlockRegistration.CHALCEDONY_BRACKET_VICTORIAN.get());
                         output.accept(BlockRegistration.CHALCEDONY_BRACKET_SCROLL.get());
@@ -294,15 +318,6 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CHALCEDONY_BRACKET_STAR_SCROLL.get());
                         output.accept(BlockRegistration.CHALCEDONY_BRACKET_SCROLL_SHELF.get());
 
-                        output.accept(BlockRegistration.CHALCEDONY_TILES.get());
-                        output.accept(BlockRegistration.CHALCEDONY_SMALL_TILES.get());
-                        output.accept(BlockRegistration.STARRY_CHISELED_CHALCEDONY.get());
-                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_BASE.get());
-                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR.get());
-                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_DORIC.get());
-                        output.accept(BlockRegistration.STARRY_CHALCEDONY_PILLAR_IONIC.get());
-                        output.accept(BlockRegistration.CHALCEDONY_WINDOW.get());
-                        output.accept(BlockRegistration.CHALCEDONY_WINDOW_PANE.get());
                         //DEEP CHALCEDONY SET
                         output.accept(BlockRegistration.DEEP_CHALCEDONY.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_STAIRS.get());
@@ -317,6 +332,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PILLAR_BASE.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PILLAR.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PILLAR_DORIC.get());
@@ -324,6 +341,21 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_TILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_SMALL_TILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.DEEP_STARRY_CHISELED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_BASE.get());
+                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR.get());
+                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_DORIC.get());
+                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_IONIC.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW_PANE.get());
 
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BRACKET_VICTORIAN.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BRACKET_SCROLL.get());
@@ -333,15 +365,6 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BRACKET_STAR_SCROLL.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BRACKET_SCROLL_SHELF.get());
 
-                        output.accept(BlockRegistration.DEEP_CHALCEDONY_TILES.get());
-                        output.accept(BlockRegistration.DEEP_CHALCEDONY_SMALL_TILES.get());
-                        output.accept(BlockRegistration.DEEP_STARRY_CHISELED_CHALCEDONY.get());
-                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_BASE.get());
-                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR.get());
-                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_DORIC.get());
-                        output.accept(BlockRegistration.DEEP_STARRY_CHALCEDONY_PILLAR_IONIC.get());
-                        output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW.get());
-                        output.accept(BlockRegistration.DEEP_CHALCEDONY_WINDOW_PANE.get());
                         //ROSE_CHALCEDONY SET
                         output.accept(BlockRegistration.ROSE_CHALCEDONY.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_STAIRS.get());
@@ -356,6 +379,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_BASE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_DORIC.get());
@@ -363,6 +388,18 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHISELED_CHALCEDONY.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_BASE.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_DORIC.get());
+                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_IONIC.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE.get());
 
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_VICTORIAN.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL.get());
@@ -372,15 +409,6 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_STAR_SCROLL.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BRACKET_SCROLL_SHELF.get());
 
-                        output.accept(BlockRegistration.ROSE_CHALCEDONY_TILES.get());
-                        output.accept(BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES.get());
-                        output.accept(BlockRegistration.ROSE_STARRY_CHISELED_CHALCEDONY.get());
-                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_BASE.get());
-                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR.get());
-                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_DORIC.get());
-                        output.accept(BlockRegistration.ROSE_STARRY_CHALCEDONY_PILLAR_IONIC.get());
-                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW.get());
-                        output.accept(BlockRegistration.ROSE_CHALCEDONY_WINDOW_PANE.get());
                         //MARBLE SET
                         output.accept(BlockRegistration.MARBLE.get());
                         output.accept(BlockRegistration.MARBLE_STAIRS.get());
@@ -395,6 +423,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MARBLE_HELIX.get());
                         output.accept(BlockRegistration.MARBLE_MEANDER.get());
                         output.accept(BlockRegistration.MARBLE_TEXTILES.get());
+                        output.accept(BlockRegistration.MARBLE_STARRY_DOOR.get());
                         output.accept(BlockRegistration.MARBLE_PILLAR_BASE.get());
                         output.accept(BlockRegistration.MARBLE_PILLAR.get());
                         output.accept(BlockRegistration.MARBLE_PILLAR_DORIC.get());
@@ -402,6 +431,20 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MARBLE_BALUSTRADE.get());
                         output.accept(BlockRegistration.MARBLE_PICKET_FENCE.get());
                         output.accept(BlockRegistration.MARBLE_PICKET_FENCE_GATE.get());
+
+                        output.accept(BlockRegistration.MARBLE_TILES.get());
+                        output.accept(BlockRegistration.MARBLE_SMALL_TILES.get());
+                        output.accept(BlockRegistration.MARBLE_DIAMOND_TILES.get());
+                        output.accept(BlockRegistration.MARBLE_DIAMOND_TILES_TOP.get());
+                        output.accept(BlockRegistration.MARBLE_DIAMOND_TILES_BOTTOM.get());
+                        output.accept(BlockRegistration.STARRY_CHISELED_MARBLE.get());
+                        output.accept(BlockRegistration.MARBLE_TILE.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_CHISELED.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_BORDER.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_BORDER_CIRCLE.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_BORDER_DETAIL.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_CORNER.get());
+                        output.accept(BlockRegistration.MARBLE_TILE_CORNER_CIRCLE.get());
 
                         output.accept(BlockRegistration.MARBLE_BRACKET_VICTORIAN.get());
                         output.accept(BlockRegistration.MARBLE_BRACKET_SCROLL.get());
@@ -411,16 +454,6 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MARBLE_BRACKET_STAR_SCROLL.get());
                         output.accept(BlockRegistration.MARBLE_BRACKET_SCROLL_SHELF.get());
 
-                        output.accept(BlockRegistration.MARBLE_TILES.get());
-                        output.accept(BlockRegistration.MARBLE_SMALL_TILES.get());
-                        output.accept(BlockRegistration.STARRY_CHISELED_MARBLE.get());
-                        output.accept(BlockRegistration.MARBLE_TILE.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_CHISELED.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_BORDER.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_BORDER_CIRCLE.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_BORDER_DETAIL.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_CORNER.get());
-                        output.accept(BlockRegistration.MARBLE_TILE_CORNER_CIRCLE.get());
 
                         //MISC SECTION
                         output.accept(BlockRegistration.COLOSSEO_PILLAR_BASE.get());

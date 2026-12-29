@@ -679,5 +679,14 @@ public class FabricBlockRenderTypeMapper {
         BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.RETRO_CAFE_SHELF_WINDOW.get(), RenderType.translucent());
 
 
+        //3.1 UPDATE
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.CHALCEDONY_FRENCH_DOOR.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE.get(), RenderType.cutout());
+        BlockRenderLayerMap.INSTANCE.putBlock(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE.get(), RenderType.cutout());
+
+
     }
 }

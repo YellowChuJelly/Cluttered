@@ -3,7 +3,7 @@
 	"credit": "Made with Blockbench",
 	"render_type": "minecraft:cutout",
 	"textures": {
-		"2": "chalcedony_balustrade",
+		"1": "chalcedony_balustrade",
 		"particle": "chalcedony_balustrade"
 	},
 	"elements": [
