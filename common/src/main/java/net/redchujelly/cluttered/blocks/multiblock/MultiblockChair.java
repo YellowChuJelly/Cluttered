@@ -39,6 +39,17 @@ public class MultiblockChair extends MultiblockPlacer{
 
     @Override
     public InteractionResult useWithoutItem(BlockState pState, Level pLevel, BlockPos pPos, Player pPlayer, BlockHitResult pHit) {
+        if (!pLevel.isClientSide && pState.getValue(OCCUPIED) && !pPlayer.isShiftKeyDown()) {
+            boolean hasSeatedChair = !pLevel.getEntitiesOfClass(
+                    ChairEntity.class,
+                    new AABB(pPos).inflate(0.0, 1.5, 0.0),
+                    chair -> chair.isVehicle() && pPos.equals(chair.getChairPos())
+            ).isEmpty();
+            if (!hasSeatedChair) {
+                pState = pState.setValue(OCCUPIED, false);
+                pLevel.setBlock(pPos, pState, 2);
+            }
+        }
         if (!pState.getValue(OCCUPIED) && !pPlayer.isShiftKeyDown()){
             if (!pLevel.isClientSide) {
                 pLevel.setBlock(pPos, pState.setValue(OCCUPIED, true), 2);
@@ -55,9 +66,15 @@ public class MultiblockChair extends MultiblockPlacer{
     @Override
     public void onRemove(BlockState pState, Level pLevel, BlockPos pPos, BlockState pNewState, boolean pMovedByPiston) {
         super.onRemove(pState, pLevel, pPos, pNewState, pMovedByPiston);
-        List<ChairEntity> chairBlocks = pLevel.getEntitiesOfClass(ChairEntity.class, new AABB(pPos));
-        for (ChairEntity chair : chairBlocks){
-            chair.kill();
+        if (!pLevel.isClientSide && !pState.is(pNewState.getBlock())) {
+            List<ChairEntity> chairBlocks = pLevel.getEntitiesOfClass(
+                    ChairEntity.class,
+                    new AABB(pPos).inflate(0.0, 1.5, 0.0),
+                    chair -> pPos.equals(chair.getChairPos())
+            );
+            for (ChairEntity chair : chairBlocks){
+                chair.kill();
+            }
         }
     }
 
