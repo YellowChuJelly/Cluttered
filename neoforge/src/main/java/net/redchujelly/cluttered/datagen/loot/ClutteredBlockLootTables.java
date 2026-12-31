@@ -1361,6 +1361,10 @@ public class ClutteredBlockLootTables extends BlockLootSubProvider {
         dropSelf(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
         dropSelf(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+        dropSelf(BlockRegistration.CHALCEDONY_ZEROJOINT.get());
+        dropSelf(BlockRegistration.CHALCEDONY_MULTICOLOR_TILES.get());
+        dropSelf(BlockRegistration.CHALCEDONY_BORDER_TILES.get());
+        dropSelf(BlockRegistration.CHALCEDONY_BORDER_TILES_CORNER.get());
 
         add(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get(), block -> createDoorTable(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get()));
         add(BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR.get(), block -> createDoorTable(BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR.get()));
@@ -1370,6 +1374,10 @@ public class ClutteredBlockLootTables extends BlockLootSubProvider {
         dropSelf(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
         dropSelf(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+        dropSelf(BlockRegistration.DEEP_CHALCEDONY_ZEROJOINT.get());
+        dropSelf(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_TILES.get());
+        dropSelf(BlockRegistration.DEEP_CHALCEDONY_BORDER_TILES.get());
+        dropSelf(BlockRegistration.DEEP_CHALCEDONY_BORDER_TILES_CORNER.get());
 
         add(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get(), block -> createDoorTable(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get()));
         add(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get(), block -> createDoorTable(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get()));
@@ -1377,13 +1385,25 @@ public class ClutteredBlockLootTables extends BlockLootSubProvider {
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES_BOTTOM.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_DIAMOND_TILES_BOTTOM.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_ZEROJOINT.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_TILES.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_BORDER_TILES.get());
+        dropSelf(BlockRegistration.ROSE_CHALCEDONY_BORDER_TILES_CORNER.get());
 
         add(BlockRegistration.MARBLE_STARRY_DOOR.get(), block -> createDoorTable(BlockRegistration.MARBLE_STARRY_DOOR.get()));
         dropSelf(BlockRegistration.MARBLE_DIAMOND_TILES.get());
         dropSelf(BlockRegistration.MARBLE_DIAMOND_TILES_TOP.get());
         dropSelf(BlockRegistration.MARBLE_DIAMOND_TILES_BOTTOM.get());
+        dropSelf(BlockRegistration.MARBLE_ZEROJOINT.get());
+        dropSelf(BlockRegistration.MARBLE_BORDER_TILES.get());
+        dropSelf(BlockRegistration.MARBLE_BORDER_TILES_CORNER.get());
+
+        dropSelf(BlockRegistration.FRUIT_VINE_WALLPAPER.get());
+        dropSelf(BlockRegistration.FRUIT_VINE_WALLPAPER_TOP.get());
+        dropSelf(BlockRegistration.FRUIT_VINE_WALLPAPER_BOTTOM.get());
 
     }
 

@@ -285,6 +285,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_BORDER_TILES.get());
+                        output.accept(BlockRegistration.CHALCEDONY_BORDER_TILES_CORNER.get());
                         output.accept(BlockRegistration.CHALCEDONY_STARRY_DOOR.get());
                         output.accept(BlockRegistration.CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.CHALCEDONY_PILLAR_BASE.get());
@@ -294,6 +296,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.CHALCEDONY_ZEROJOINT.get());
+                        output.accept(BlockRegistration.CHALCEDONY_MULTICOLOR_TILES.get());
                         output.accept(BlockRegistration.CHALCEDONY_TILES.get());
                         output.accept(BlockRegistration.CHALCEDONY_SMALL_TILES.get());
                         output.accept(BlockRegistration.CHALCEDONY_DIAMOND_TILES.get());
@@ -332,6 +336,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_BORDER_TILES.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_BORDER_TILES_CORNER.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_STARRY_DOOR.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PILLAR_BASE.get());
@@ -341,6 +347,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_ZEROJOINT.get());
+                        output.accept(BlockRegistration.DEEP_CHALCEDONY_MULTICOLOR_TILES.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_TILES.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_SMALL_TILES.get());
                         output.accept(BlockRegistration.DEEP_CHALCEDONY_DIAMOND_TILES.get());
@@ -379,6 +387,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_HELIX.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_MEANDER.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_TEXTILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BORDER_TILES.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_BORDER_TILES_CORNER.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_STARRY_DOOR.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_FRENCH_DOOR.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PILLAR_BASE.get());
@@ -388,6 +398,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_BALUSTRADE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_PICKET_FENCE_GATE.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_ZEROJOINT.get());
+                        output.accept(BlockRegistration.ROSE_CHALCEDONY_MULTICOLOR_TILES.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_TILES.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_SMALL_TILES.get());
                         output.accept(BlockRegistration.ROSE_CHALCEDONY_DIAMOND_TILES.get());
@@ -426,6 +438,8 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MARBLE_HELIX.get());
                         output.accept(BlockRegistration.MARBLE_MEANDER.get());
                         output.accept(BlockRegistration.MARBLE_TEXTILES.get());
+                        output.accept(BlockRegistration.MARBLE_BORDER_TILES.get());
+                        output.accept(BlockRegistration.MARBLE_BORDER_TILES_CORNER.get());
                         output.accept(BlockRegistration.MARBLE_STARRY_DOOR.get());
                         output.accept(BlockRegistration.MARBLE_PILLAR_BASE.get());
                         output.accept(BlockRegistration.MARBLE_PILLAR.get());
@@ -435,6 +449,7 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.MARBLE_PICKET_FENCE.get());
                         output.accept(BlockRegistration.MARBLE_PICKET_FENCE_GATE.get());
 
+                        output.accept(BlockRegistration.MARBLE_ZEROJOINT.get());
                         output.accept(BlockRegistration.MARBLE_TILES.get());
                         output.accept(BlockRegistration.MARBLE_SMALL_TILES.get());
                         output.accept(BlockRegistration.MARBLE_DIAMOND_TILES.get());
@@ -580,25 +595,24 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.DIAMOND_WALLPAPER_ANCHOR_BOTTOM_WHITE.get());
                         output.accept(BlockRegistration.DIAMOND_WALLPAPER_ANCHOR_TOP_WHITE.get());
 
-
-                        output.accept(BlockRegistration.STARRY_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.STARRY_WALLPAPER.get());
+                        output.accept(BlockRegistration.STARRY_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.STARRY_WALLPAPER_TOP.get());
 
-                        output.accept(BlockRegistration.DARK_STARRY_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.DARK_STARRY_WALLPAPER.get());
+                        output.accept(BlockRegistration.DARK_STARRY_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.DARK_STARRY_WALLPAPER_TOP.get());
 
-                        output.accept(BlockRegistration.CHIC_WALLPAPER_LOWER_TRIM.get());
                         output.accept(BlockRegistration.CHIC_WALLPAPER.get());
+                        output.accept(BlockRegistration.CHIC_WALLPAPER_LOWER_TRIM.get());
                         output.accept(BlockRegistration.CHIC_WALLPAPER_UPPER_TRIM.get());
 
-                        output.accept(BlockRegistration.PINK_STRIPE_WALLPAPER_LOWER_TRIM.get());
                         output.accept(BlockRegistration.PINK_STRIPE_WALLPAPER.get());
+                        output.accept(BlockRegistration.PINK_STRIPE_WALLPAPER_LOWER_TRIM.get());
                         output.accept(BlockRegistration.PINK_STRIPE_WALLPAPER_UPPER_TRIM.get());
 
-                        output.accept(BlockRegistration.RIALTO_GOLD_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.RIALTO_GOLD_WALLPAPER.get());
+                        output.accept(BlockRegistration.RIALTO_GOLD_WALLPAPER_BOTTOM.get());
                         output.accept(BlockRegistration.RIALTO_GOLD_WALLPAPER_TOP.get());
 
                         output.accept(BlockRegistration.GHOST_WALLPAPER_WAINSCOTING.get());
@@ -607,19 +621,19 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.GHOST_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.GHOST_WALLPAPER_BOTTOM.get());
 
-                        output.accept(BlockRegistration.HALLOWEEN_WAINSCOTING.get());
                         output.accept(BlockRegistration.HALLOWEEN_WALLPAPER.get());
                         output.accept(BlockRegistration.HALLOWEEN_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.HALLOWEEN_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.HALLOWEEN_WAINSCOTING.get());
 
                         output.accept(BlockRegistration.CONFECTIONARY_WALLPAPER.get());
-                        output.accept(BlockRegistration.CONFECTIONARY_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.CONFECTIONARY_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.CONFECTIONARY_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.BLUE_WAINSCOTING.get());
 
                         output.accept(BlockRegistration.MINT_WALLPAPER.get());
-                        output.accept(BlockRegistration.MINT_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.MINT_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.MINT_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.BROWN_WAINSCOTING.get());
 
                         output.accept(BlockRegistration.TARTAN_YELLOW_WALLPAPER.get());
@@ -631,18 +645,18 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.RETRO_RAINBOW_WALLPAPER.get());
 
                         output.accept(BlockRegistration.FLORAL_BERRY_WALLPAPER.get());
-                        output.accept(BlockRegistration.FLORAL_BERRY_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.FLORAL_BERRY_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.FLORAL_BERRY_WALLPAPER_TOP.get());
 
                         output.accept(BlockRegistration.STRIPED_FLORAL_WALLPAPER.get());
-                        output.accept(BlockRegistration.STRIPED_FLORAL_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.STRIPED_FLORAL_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.STRIPED_FLORAL_WALLPAPER_TOP.get());
 
                         output.accept(BlockRegistration.FLORAL_BORDER_WALLPAPER.get());
 
                         output.accept(BlockRegistration.MARIGOLD_WALLPAPER.get());
-                        output.accept(BlockRegistration.MARIGOLD_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.MARIGOLD_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.MARIGOLD_WALLPAPER_TOP.get());
 
                         output.accept(BlockRegistration.CHECKERED_FRUIT_WALLPAPER.get());
                         output.accept(BlockRegistration.APPLE_WALLPAPER.get());
@@ -650,8 +664,12 @@ public class CreativeTabRegistration {
                         output.accept(BlockRegistration.TROPICAL_FISH_WALLPAPER.get());
 
                         output.accept(BlockRegistration.BLUE_ROSE_STRIPED_WALLPAPER.get());
-                        output.accept(BlockRegistration.BLUE_ROSE_STRIPED_WALLPAPER_TOP.get());
                         output.accept(BlockRegistration.BLUE_ROSE_STRIPED_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.BLUE_ROSE_STRIPED_WALLPAPER_TOP.get());
+
+                        output.accept(BlockRegistration.FRUIT_VINE_WALLPAPER.get());
+                        output.accept(BlockRegistration.FRUIT_VINE_WALLPAPER_BOTTOM.get());
+                        output.accept(BlockRegistration.FRUIT_VINE_WALLPAPER_TOP.get());
 
                         output.accept(BlockRegistration.GINGERBREAD_BRICKS.get());
                         output.accept(BlockRegistration.GINGERBREAD_BRICK_STAIRS.get());
